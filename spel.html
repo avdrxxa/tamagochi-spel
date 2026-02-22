@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagochi game</title>
+    <link rel="stylesheet" href="spel.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap" rel="stylesheet">
+    <script src="spel.js" defer></script>
+</head>
+<body>
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+    </div>
+    <div id="main">
+        <button class="openbtn" onclick="openNav()">&#9776; Open History bar</button>
+        <div class="rund">
+            <h2>Choose a baby pet</h2>
+            <select class="choosePet">
+                <option value=""></option>
+                <option value="giraffe">giraffe</option>
+                <option value="fox">fox</option>
+                <option value="raccoon">raccoon</option>
+                <option value="lynx">lynx</option>
+            </select>
+            <label>
+                Pick the name
+            </label>
+            <input type="text" class="pickName">
+            <button class="adopt">Adopt</button>
+        </div>
+    </div>
+    <footer>
+        <p>Game by Andreea-Raluca Damian </p>
+    </footer>
+</body>
+</html>

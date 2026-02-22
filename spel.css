@@ -1,0 +1,179 @@
+body{
+    background-color: #D6AAFF;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+div.rund{
+    border-radius: 9999%;
+    background-color: #4EE7AE;
+    border: 6px solid #3cbf8f;
+    width: 700px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 50px;
+}
+
+footer{
+    color: rgb(204, 123, 205);
+    font-size: 30px;
+    position: fixed;
+    bottom: 2px;
+    text-shadow:1px 1px solid rgb(227, 137, 229);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h2, label{
+    font-size: 50px;
+    font-family:'Jaro', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 8px;
+    color: #3cbf8f;
+    margin: 70px 0 40px 0;
+}
+.choosePet{
+    padding: 5px 180px;
+    border: 2px solid #D6AAFF;
+    font-family: 'Jaro', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(237, 177, 238);
+    border-radius: 10px;
+    font-size: 25px;
+    text-align: center;
+}
+.pickName{
+    padding: 6px 90px;
+    border: 2px solid #D6AAFF;
+    font-family: 'Jaro', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(237, 177, 238);
+    border-radius: 10px;
+    font-size: 25px;
+    text-align: center;
+}
+
+button{
+    color: rgb(214, 137, 215);
+    background-color: rgb(244, 202, 244);
+    border: 2px solid rgb(237, 177, 238);
+    padding: 15px 50px;
+    margin-top: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    letter-spacing: 3px;
+    border-radius: 10px;
+    font-family: 'Jaro', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+img{
+    width: 150px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+.knappar{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 90px;
+    justify-content: space-around;
+    .nap, .eat, .pet{
+        padding: 15px 70px;
+    };
+}
+.energy, .fullness, .happiness{
+    width: 350px;
+    accent-color: rgb(214, 137, 215);
+    -webkit-appearance: none;
+    overflow: hidden;
+}
+.energy::-webkit-progress-bar, .fullness::-webkit-progress-bar,.happiness::-webkit-progress-bar {
+    background-color: white;
+    border-radius: 20px;
+}
+
+.energy::-webkit-progress-value, .fullness::-webkit-progress-value,.happiness::-webkit-progress-value  {
+    background-color: rgb(237, 177, 238); 
+    border-radius: 20px;
+}
+
+.tabell{
+    color: rgb(217, 113, 219);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h3{
+    font-family: 'Jaro', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(217, 113, 219);
+    letter-spacing: 3px;
+}
+.openBtn{
+    position: absolute;
+    right: 2px;
+    top: 10px;
+}
+
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed; 
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #e5caff;
+    border: 2px solid #d2abf5;
+    overflow-x: hidden; 
+    padding-top: 60px;
+    transition: 0.5s; 
+}
+
+.sidebar a, .sidebar p {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #ffffff;
+    text-shadow: #cdcdcd 1px 1px 1px;
+    display: block;
+    transition: 0.3s;
+}   
+
+.sidebar .closebtn {
+    color: #ffe7fd;
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+.openbtn {
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #ffc5fa;
+    color: #e886e6;
+    padding: 10px 15px;
+    border: none;
+    width: 200px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.openbtn:hover {
+    background-color: #fbb2fa;
+}
+#main {
+    transition: margin-left .5s;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-height: 450px) {
+    .sidebar {padding-top: 15px;}
+    .sidebar a, .sidebar p {font-size: 18px;}
+}
